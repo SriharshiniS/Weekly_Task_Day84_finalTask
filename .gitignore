@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+venv/
+model/*.keras
+model/*.pkl
+logs/*.csv
+.DS_Store
